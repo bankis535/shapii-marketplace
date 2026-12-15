@@ -1,0 +1,50 @@
+{
+  "name": "SHAPII — Marketplace & Layanan Lokal",
+  "short_name": "SHAPII",
+  "description": "Marketplace UMKM lokal, layanan jasa, perhitungan ongkir GPS, panel kurir, kartu ucapan 24 jam, dan mini game arcade.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "id-ID",
+  "categories": ["shopping", "lifestyle", "games", "utilities"],
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Beranda Produk",
+      "short_name": "Beranda",
+      "description": "Jelajahi produk UMKM dan layanan jasa lokal",
+      "url": "/?tab=home",
+      "icons": [{ "src": "/logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Panel Delivery & Kurir",
+      "short_name": "Delivery",
+      "description": "Pantau pesanan atau buka panel driver kurir",
+      "url": "/?tab=delivery",
+      "icons": [{ "src": "/logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Fun & Arcade",
+      "short_name": "Fun",
+      "description": "Kartu ucapan 24 jam dan koleksi game klasik",
+      "url": "/?tab=fun",
+      "icons": [{ "src": "/logo.png", "sizes": "192x192" }]
+    }
+  ]
+}
